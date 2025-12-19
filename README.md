@@ -1,2 +1,3 @@
-# git-practice
-My first GitHub repository
+# My First GitHub Repo
+Learning Git and GitHub 🚀
+
